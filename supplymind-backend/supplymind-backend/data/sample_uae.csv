@@ -1,0 +1,1301 @@
+date,product,quantity,price,category
+2024-01-01,Red Bull 24pk,188,22.0,Beverages
+2024-01-08,Red Bull 24pk,168,22.46,Beverages
+2024-01-15,Red Bull 24pk,193,23.51,Beverages
+2024-01-22,Red Bull 24pk,201,22.15,Beverages
+2024-01-29,Red Bull 24pk,176,22.01,Beverages
+2024-02-05,Red Bull 24pk,165,23.11,Beverages
+2024-02-12,Red Bull 24pk,210,22.4,Beverages
+2024-02-19,Red Bull 24pk,390,23.2,Beverages
+2024-02-26,Red Bull 24pk,656,23.31,Beverages
+2024-03-04,Red Bull 24pk,1574,21.96,Beverages
+2024-03-11,Red Bull 24pk,2163,23.56,Beverages
+2024-03-18,Red Bull 24pk,2515,22.3,Beverages
+2024-03-25,Red Bull 24pk,1996,22.72,Beverages
+2024-04-01,Red Bull 24pk,1011,22.17,Beverages
+2024-04-08,Red Bull 24pk,649,23.34,Beverages
+2024-04-15,Red Bull 24pk,348,23.63,Beverages
+2024-04-22,Red Bull 24pk,229,24.19,Beverages
+2024-04-29,Red Bull 24pk,173,23.22,Beverages
+2024-05-06,Red Bull 24pk,198,23.37,Beverages
+2024-05-13,Red Bull 24pk,200,23.28,Beverages
+2024-05-20,Red Bull 24pk,191,22.05,Beverages
+2024-05-27,Red Bull 24pk,165,22.61,Beverages
+2024-06-03,Red Bull 24pk,157,22.48,Beverages
+2024-06-10,Red Bull 24pk,158,22.59,Beverages
+2024-06-17,Red Bull 24pk,219,22.79,Beverages
+2024-06-24,Red Bull 24pk,262,22.43,Beverages
+2024-07-01,Red Bull 24pk,311,24.11,Beverages
+2024-07-08,Red Bull 24pk,414,23.35,Beverages
+2024-07-15,Red Bull 24pk,301,23.63,Beverages
+2024-07-22,Red Bull 24pk,245,22.82,Beverages
+2024-07-29,Red Bull 24pk,242,23.42,Beverages
+2024-08-05,Red Bull 24pk,183,23.53,Beverages
+2024-08-12,Red Bull 24pk,199,23.74,Beverages
+2024-08-19,Red Bull 24pk,165,22.02,Beverages
+2024-08-26,Red Bull 24pk,170,22.56,Beverages
+2024-09-02,Red Bull 24pk,164,24.12,Beverages
+2024-09-09,Red Bull 24pk,200,22.67,Beverages
+2024-09-16,Red Bull 24pk,188,22.86,Beverages
+2024-09-23,Red Bull 24pk,202,23.0,Beverages
+2024-09-30,Red Bull 24pk,167,22.51,Beverages
+2024-10-07,Red Bull 24pk,183,22.55,Beverages
+2024-10-14,Red Bull 24pk,185,24.02,Beverages
+2024-10-21,Red Bull 24pk,175,22.45,Beverages
+2024-10-28,Red Bull 24pk,207,23.12,Beverages
+2024-11-04,Red Bull 24pk,171,22.05,Beverages
+2024-11-11,Red Bull 24pk,200,23.39,Beverages
+2024-11-18,Red Bull 24pk,280,22.92,Beverages
+2024-11-25,Red Bull 24pk,250,22.83,Beverages
+2024-12-02,Red Bull 24pk,312,23.17,Beverages
+2024-12-09,Red Bull 24pk,303,23.93,Beverages
+2024-12-16,Red Bull 24pk,214,23.61,Beverages
+2024-12-23,Red Bull 24pk,266,23.19,Beverages
+2024-01-01,Nido Powder 900g,158,11.56,Dairy
+2024-01-08,Nido Powder 900g,150,11.33,Dairy
+2024-01-15,Nido Powder 900g,168,11.92,Dairy
+2024-01-22,Nido Powder 900g,189,11.13,Dairy
+2024-01-29,Nido Powder 900g,170,11.03,Dairy
+2024-02-05,Nido Powder 900g,191,11.82,Dairy
+2024-02-12,Nido Powder 900g,217,11.56,Dairy
+2024-02-19,Nido Powder 900g,364,11.0,Dairy
+2024-02-26,Nido Powder 900g,730,11.44,Dairy
+2024-03-04,Nido Powder 900g,1474,11.43,Dairy
+2024-03-11,Nido Powder 900g,1265,11.2,Dairy
+2024-03-18,Nido Powder 900g,1206,11.89,Dairy
+2024-03-25,Nido Powder 900g,807,11.78,Dairy
+2024-04-01,Nido Powder 900g,366,10.9,Dairy
+2024-04-08,Nido Powder 900g,270,11.91,Dairy
+2024-04-15,Nido Powder 900g,149,11.38,Dairy
+2024-04-22,Nido Powder 900g,148,11.7,Dairy
+2024-04-29,Nido Powder 900g,184,10.98,Dairy
+2024-05-06,Nido Powder 900g,169,11.46,Dairy
+2024-05-13,Nido Powder 900g,158,11.82,Dairy
+2024-05-20,Nido Powder 900g,166,11.07,Dairy
+2024-05-27,Nido Powder 900g,172,11.66,Dairy
+2024-06-03,Nido Powder 900g,155,11.19,Dairy
+2024-06-10,Nido Powder 900g,195,11.57,Dairy
+2024-06-17,Nido Powder 900g,167,11.42,Dairy
+2024-06-24,Nido Powder 900g,151,11.09,Dairy
+2024-07-01,Nido Powder 900g,154,11.5,Dairy
+2024-07-08,Nido Powder 900g,133,11.08,Dairy
+2024-07-15,Nido Powder 900g,111,11.55,Dairy
+2024-07-22,Nido Powder 900g,102,11.86,Dairy
+2024-07-29,Nido Powder 900g,141,10.91,Dairy
+2024-08-05,Nido Powder 900g,133,11.59,Dairy
+2024-08-12,Nido Powder 900g,148,10.98,Dairy
+2024-08-19,Nido Powder 900g,192,11.48,Dairy
+2024-08-26,Nido Powder 900g,169,11.72,Dairy
+2024-09-02,Nido Powder 900g,186,11.05,Dairy
+2024-09-09,Nido Powder 900g,149,11.32,Dairy
+2024-09-16,Nido Powder 900g,166,11.36,Dairy
+2024-09-23,Nido Powder 900g,182,11.6,Dairy
+2024-09-30,Nido Powder 900g,195,10.94,Dairy
+2024-10-07,Nido Powder 900g,165,11.22,Dairy
+2024-10-14,Nido Powder 900g,188,11.11,Dairy
+2024-10-21,Nido Powder 900g,154,11.34,Dairy
+2024-10-28,Nido Powder 900g,166,11.15,Dairy
+2024-11-04,Nido Powder 900g,157,11.88,Dairy
+2024-11-11,Nido Powder 900g,167,11.81,Dairy
+2024-11-18,Nido Powder 900g,173,10.89,Dairy
+2024-11-25,Nido Powder 900g,195,11.78,Dairy
+2024-12-02,Nido Powder 900g,194,11.89,Dairy
+2024-12-09,Nido Powder 900g,188,11.02,Dairy
+2024-12-16,Nido Powder 900g,169,11.07,Dairy
+2024-12-23,Nido Powder 900g,165,10.9,Dairy
+2024-01-01,Basmati Rice 5kg,251,9.12,Dry Goods
+2024-01-08,Basmati Rice 5kg,242,8.95,Dry Goods
+2024-01-15,Basmati Rice 5kg,256,8.63,Dry Goods
+2024-01-22,Basmati Rice 5kg,296,9.13,Dry Goods
+2024-01-29,Basmati Rice 5kg,264,8.89,Dry Goods
+2024-02-05,Basmati Rice 5kg,233,8.52,Dry Goods
+2024-02-12,Basmati Rice 5kg,402,8.77,Dry Goods
+2024-02-19,Basmati Rice 5kg,545,8.92,Dry Goods
+2024-02-26,Basmati Rice 5kg,897,8.77,Dry Goods
+2024-03-04,Basmati Rice 5kg,2082,9.01,Dry Goods
+2024-03-11,Basmati Rice 5kg,2042,9.1,Dry Goods
+2024-03-18,Basmati Rice 5kg,1883,8.43,Dry Goods
+2024-03-25,Basmati Rice 5kg,1141,8.85,Dry Goods
+2024-04-01,Basmati Rice 5kg,547,8.37,Dry Goods
+2024-04-08,Basmati Rice 5kg,415,8.48,Dry Goods
+2024-04-15,Basmati Rice 5kg,267,8.8,Dry Goods
+2024-04-22,Basmati Rice 5kg,254,8.77,Dry Goods
+2024-04-29,Basmati Rice 5kg,262,9.08,Dry Goods
+2024-05-06,Basmati Rice 5kg,237,8.89,Dry Goods
+2024-05-13,Basmati Rice 5kg,240,8.61,Dry Goods
+2024-05-20,Basmati Rice 5kg,312,8.53,Dry Goods
+2024-05-27,Basmati Rice 5kg,351,8.92,Dry Goods
+2024-06-03,Basmati Rice 5kg,389,8.66,Dry Goods
+2024-06-10,Basmati Rice 5kg,598,9.13,Dry Goods
+2024-06-17,Basmati Rice 5kg,389,8.45,Dry Goods
+2024-06-24,Basmati Rice 5kg,345,9.08,Dry Goods
+2024-07-01,Basmati Rice 5kg,331,9.03,Dry Goods
+2024-07-08,Basmati Rice 5kg,250,8.4,Dry Goods
+2024-07-15,Basmati Rice 5kg,286,8.88,Dry Goods
+2024-07-22,Basmati Rice 5kg,269,9.12,Dry Goods
+2024-07-29,Basmati Rice 5kg,272,8.27,Dry Goods
+2024-08-05,Basmati Rice 5kg,285,8.53,Dry Goods
+2024-08-12,Basmati Rice 5kg,273,9.08,Dry Goods
+2024-08-19,Basmati Rice 5kg,231,8.37,Dry Goods
+2024-08-26,Basmati Rice 5kg,229,8.75,Dry Goods
+2024-09-02,Basmati Rice 5kg,242,8.79,Dry Goods
+2024-09-09,Basmati Rice 5kg,277,8.44,Dry Goods
+2024-09-16,Basmati Rice 5kg,270,8.49,Dry Goods
+2024-09-23,Basmati Rice 5kg,259,9.05,Dry Goods
+2024-09-30,Basmati Rice 5kg,287,8.35,Dry Goods
+2024-10-07,Basmati Rice 5kg,254,8.51,Dry Goods
+2024-10-14,Basmati Rice 5kg,221,8.94,Dry Goods
+2024-10-21,Basmati Rice 5kg,271,8.49,Dry Goods
+2024-10-28,Basmati Rice 5kg,279,8.74,Dry Goods
+2024-11-04,Basmati Rice 5kg,254,8.27,Dry Goods
+2024-11-11,Basmati Rice 5kg,227,9.03,Dry Goods
+2024-11-18,Basmati Rice 5kg,292,8.74,Dry Goods
+2024-11-25,Basmati Rice 5kg,286,8.77,Dry Goods
+2024-12-02,Basmati Rice 5kg,233,8.38,Dry Goods
+2024-12-09,Basmati Rice 5kg,245,9.05,Dry Goods
+2024-12-16,Basmati Rice 5kg,283,9.01,Dry Goods
+2024-12-23,Basmati Rice 5kg,291,8.45,Dry Goods
+2024-01-01,Ariel Powder 3kg,102,9.12,Cleaning
+2024-01-08,Ariel Powder 3kg,119,9.86,Cleaning
+2024-01-15,Ariel Powder 3kg,107,9.61,Cleaning
+2024-01-22,Ariel Powder 3kg,99,9.91,Cleaning
+2024-01-29,Ariel Powder 3kg,122,9.95,Cleaning
+2024-02-05,Ariel Powder 3kg,120,9.86,Cleaning
+2024-02-12,Ariel Powder 3kg,94,9.72,Cleaning
+2024-02-19,Ariel Powder 3kg,104,9.91,Cleaning
+2024-02-26,Ariel Powder 3kg,120,9.85,Cleaning
+2024-03-04,Ariel Powder 3kg,120,9.28,Cleaning
+2024-03-11,Ariel Powder 3kg,119,9.13,Cleaning
+2024-03-18,Ariel Powder 3kg,122,9.84,Cleaning
+2024-03-25,Ariel Powder 3kg,101,9.8,Cleaning
+2024-04-01,Ariel Powder 3kg,109,9.31,Cleaning
+2024-04-08,Ariel Powder 3kg,120,9.24,Cleaning
+2024-04-15,Ariel Powder 3kg,94,9.21,Cleaning
+2024-04-22,Ariel Powder 3kg,104,9.85,Cleaning
+2024-04-29,Ariel Powder 3kg,125,9.29,Cleaning
+2024-05-06,Ariel Powder 3kg,115,9.4,Cleaning
+2024-05-13,Ariel Powder 3kg,126,9.53,Cleaning
+2024-05-20,Ariel Powder 3kg,142,9.13,Cleaning
+2024-05-27,Ariel Powder 3kg,179,9.19,Cleaning
+2024-06-03,Ariel Powder 3kg,215,9.28,Cleaning
+2024-06-10,Ariel Powder 3kg,194,9.44,Cleaning
+2024-06-17,Ariel Powder 3kg,202,9.32,Cleaning
+2024-06-24,Ariel Powder 3kg,162,9.51,Cleaning
+2024-07-01,Ariel Powder 3kg,121,9.57,Cleaning
+2024-07-08,Ariel Powder 3kg,102,9.7,Cleaning
+2024-07-15,Ariel Powder 3kg,94,9.9,Cleaning
+2024-07-22,Ariel Powder 3kg,111,9.71,Cleaning
+2024-07-29,Ariel Powder 3kg,118,9.66,Cleaning
+2024-08-05,Ariel Powder 3kg,106,9.09,Cleaning
+2024-08-12,Ariel Powder 3kg,115,9.34,Cleaning
+2024-08-19,Ariel Powder 3kg,104,9.83,Cleaning
+2024-08-26,Ariel Powder 3kg,117,9.31,Cleaning
+2024-09-02,Ariel Powder 3kg,104,9.41,Cleaning
+2024-09-09,Ariel Powder 3kg,107,9.31,Cleaning
+2024-09-16,Ariel Powder 3kg,98,9.42,Cleaning
+2024-09-23,Ariel Powder 3kg,125,9.67,Cleaning
+2024-09-30,Ariel Powder 3kg,123,9.61,Cleaning
+2024-10-07,Ariel Powder 3kg,103,9.55,Cleaning
+2024-10-14,Ariel Powder 3kg,94,9.3,Cleaning
+2024-10-21,Ariel Powder 3kg,108,9.58,Cleaning
+2024-10-28,Ariel Powder 3kg,115,9.47,Cleaning
+2024-11-04,Ariel Powder 3kg,108,9.23,Cleaning
+2024-11-11,Ariel Powder 3kg,109,9.88,Cleaning
+2024-11-18,Ariel Powder 3kg,120,9.19,Cleaning
+2024-11-25,Ariel Powder 3kg,96,9.51,Cleaning
+2024-12-02,Ariel Powder 3kg,114,9.34,Cleaning
+2024-12-09,Ariel Powder 3kg,121,9.74,Cleaning
+2024-12-16,Ariel Powder 3kg,116,9.24,Cleaning
+2024-12-23,Ariel Powder 3kg,100,9.05,Cleaning
+2024-01-01,Baskin Robbins 1L,69,10.27,Frozen
+2024-01-08,Baskin Robbins 1L,83,9.86,Frozen
+2024-01-15,Baskin Robbins 1L,73,10.43,Frozen
+2024-01-22,Baskin Robbins 1L,68,10.5,Frozen
+2024-01-29,Baskin Robbins 1L,75,10.04,Frozen
+2024-02-05,Baskin Robbins 1L,79,9.79,Frozen
+2024-02-12,Baskin Robbins 1L,81,10.58,Frozen
+2024-02-19,Baskin Robbins 1L,66,10.22,Frozen
+2024-02-26,Baskin Robbins 1L,68,10.77,Frozen
+2024-03-04,Baskin Robbins 1L,75,9.84,Frozen
+2024-03-11,Baskin Robbins 1L,69,10.66,Frozen
+2024-03-18,Baskin Robbins 1L,74,10.61,Frozen
+2024-03-25,Baskin Robbins 1L,79,10.8,Frozen
+2024-04-01,Baskin Robbins 1L,77,10.76,Frozen
+2024-04-08,Baskin Robbins 1L,84,10.42,Frozen
+2024-04-15,Baskin Robbins 1L,80,10.3,Frozen
+2024-04-22,Baskin Robbins 1L,82,10.35,Frozen
+2024-04-29,Baskin Robbins 1L,84,10.55,Frozen
+2024-05-06,Baskin Robbins 1L,74,10.05,Frozen
+2024-05-13,Baskin Robbins 1L,69,10.44,Frozen
+2024-05-20,Baskin Robbins 1L,81,10.32,Frozen
+2024-05-27,Baskin Robbins 1L,78,10.07,Frozen
+2024-06-03,Baskin Robbins 1L,65,10.08,Frozen
+2024-06-10,Baskin Robbins 1L,70,10.11,Frozen
+2024-06-17,Baskin Robbins 1L,89,9.93,Frozen
+2024-06-24,Baskin Robbins 1L,104,10.5,Frozen
+2024-07-01,Baskin Robbins 1L,148,9.85,Frozen
+2024-07-08,Baskin Robbins 1L,160,10.34,Frozen
+2024-07-15,Baskin Robbins 1L,136,10.0,Frozen
+2024-07-22,Baskin Robbins 1L,111,10.72,Frozen
+2024-07-29,Baskin Robbins 1L,90,10.5,Frozen
+2024-08-05,Baskin Robbins 1L,83,10.57,Frozen
+2024-08-12,Baskin Robbins 1L,72,9.79,Frozen
+2024-08-19,Baskin Robbins 1L,72,10.56,Frozen
+2024-08-26,Baskin Robbins 1L,83,10.77,Frozen
+2024-09-02,Baskin Robbins 1L,73,10.55,Frozen
+2024-09-09,Baskin Robbins 1L,76,10.41,Frozen
+2024-09-16,Baskin Robbins 1L,69,10.01,Frozen
+2024-09-23,Baskin Robbins 1L,74,9.81,Frozen
+2024-09-30,Baskin Robbins 1L,71,10.48,Frozen
+2024-10-07,Baskin Robbins 1L,73,9.95,Frozen
+2024-10-14,Baskin Robbins 1L,74,9.92,Frozen
+2024-10-21,Baskin Robbins 1L,78,9.81,Frozen
+2024-10-28,Baskin Robbins 1L,73,10.37,Frozen
+2024-11-04,Baskin Robbins 1L,64,10.45,Frozen
+2024-11-11,Baskin Robbins 1L,67,10.26,Frozen
+2024-11-18,Baskin Robbins 1L,65,10.18,Frozen
+2024-11-25,Baskin Robbins 1L,69,10.12,Frozen
+2024-12-02,Baskin Robbins 1L,81,10.18,Frozen
+2024-12-09,Baskin Robbins 1L,81,10.64,Frozen
+2024-12-16,Baskin Robbins 1L,69,9.87,Frozen
+2024-12-23,Baskin Robbins 1L,64,10.34,Frozen
+2024-01-01,Al Ain Water 24pk,575,3.25,Beverages
+2024-01-08,Al Ain Water 24pk,523,3.39,Beverages
+2024-01-15,Al Ain Water 24pk,523,3.38,Beverages
+2024-01-22,Al Ain Water 24pk,567,3.2,Beverages
+2024-01-29,Al Ain Water 24pk,428,3.19,Beverages
+2024-02-05,Al Ain Water 24pk,444,3.36,Beverages
+2024-02-12,Al Ain Water 24pk,692,3.21,Beverages
+2024-02-19,Al Ain Water 24pk,1098,3.39,Beverages
+2024-02-26,Al Ain Water 24pk,1791,3.34,Beverages
+2024-03-04,Al Ain Water 24pk,4298,3.17,Beverages
+2024-03-11,Al Ain Water 24pk,6030,3.45,Beverages
+2024-03-18,Al Ain Water 24pk,6476,3.14,Beverages
+2024-03-25,Al Ain Water 24pk,4600,3.36,Beverages
+2024-04-01,Al Ain Water 24pk,3640,3.27,Beverages
+2024-04-08,Al Ain Water 24pk,1738,3.16,Beverages
+2024-04-15,Al Ain Water 24pk,936,3.34,Beverages
+2024-04-22,Al Ain Water 24pk,554,3.39,Beverages
+2024-04-29,Al Ain Water 24pk,553,3.33,Beverages
+2024-05-06,Al Ain Water 24pk,443,3.46,Beverages
+2024-05-13,Al Ain Water 24pk,542,3.25,Beverages
+2024-05-20,Al Ain Water 24pk,489,3.26,Beverages
+2024-05-27,Al Ain Water 24pk,501,3.25,Beverages
+2024-06-03,Al Ain Water 24pk,552,3.41,Beverages
+2024-06-10,Al Ain Water 24pk,441,3.45,Beverages
+2024-06-17,Al Ain Water 24pk,610,3.41,Beverages
+2024-06-24,Al Ain Water 24pk,804,3.28,Beverages
+2024-07-01,Al Ain Water 24pk,994,3.45,Beverages
+2024-07-08,Al Ain Water 24pk,1024,3.4,Beverages
+2024-07-15,Al Ain Water 24pk,939,3.29,Beverages
+2024-07-22,Al Ain Water 24pk,743,3.38,Beverages
+2024-07-29,Al Ain Water 24pk,545,3.42,Beverages
+2024-08-05,Al Ain Water 24pk,550,3.16,Beverages
+2024-08-12,Al Ain Water 24pk,557,3.22,Beverages
+2024-08-19,Al Ain Water 24pk,495,3.34,Beverages
+2024-08-26,Al Ain Water 24pk,482,3.14,Beverages
+2024-09-02,Al Ain Water 24pk,553,3.2,Beverages
+2024-09-09,Al Ain Water 24pk,457,3.4,Beverages
+2024-09-16,Al Ain Water 24pk,476,3.43,Beverages
+2024-09-23,Al Ain Water 24pk,530,3.23,Beverages
+2024-09-30,Al Ain Water 24pk,427,3.45,Beverages
+2024-10-07,Al Ain Water 24pk,438,3.37,Beverages
+2024-10-14,Al Ain Water 24pk,498,3.39,Beverages
+2024-10-21,Al Ain Water 24pk,529,3.35,Beverages
+2024-10-28,Al Ain Water 24pk,499,3.4,Beverages
+2024-11-04,Al Ain Water 24pk,477,3.21,Beverages
+2024-11-11,Al Ain Water 24pk,665,3.24,Beverages
+2024-11-18,Al Ain Water 24pk,732,3.29,Beverages
+2024-11-25,Al Ain Water 24pk,807,3.28,Beverages
+2024-12-02,Al Ain Water 24pk,811,3.24,Beverages
+2024-12-09,Al Ain Water 24pk,781,3.22,Beverages
+2024-12-16,Al Ain Water 24pk,646,3.17,Beverages
+2024-12-23,Al Ain Water 24pk,635,3.17,Beverages
+2024-01-01,Vimto 1L,212,6.98,Beverages
+2024-01-08,Vimto 1L,190,6.61,Beverages
+2024-01-15,Vimto 1L,209,6.95,Beverages
+2024-01-22,Vimto 1L,240,6.82,Beverages
+2024-01-29,Vimto 1L,196,6.53,Beverages
+2024-02-05,Vimto 1L,191,6.61,Beverages
+2024-02-12,Vimto 1L,258,6.47,Beverages
+2024-02-19,Vimto 1L,439,6.65,Beverages
+2024-02-26,Vimto 1L,955,6.84,Beverages
+2024-03-04,Vimto 1L,1779,6.55,Beverages
+2024-03-11,Vimto 1L,2567,6.79,Beverages
+2024-03-18,Vimto 1L,3427,6.85,Beverages
+2024-03-25,Vimto 1L,2029,6.76,Beverages
+2024-04-01,Vimto 1L,1217,6.49,Beverages
+2024-04-08,Vimto 1L,776,6.78,Beverages
+2024-04-15,Vimto 1L,408,6.73,Beverages
+2024-04-22,Vimto 1L,230,6.89,Beverages
+2024-04-29,Vimto 1L,182,6.56,Beverages
+2024-05-06,Vimto 1L,214,6.67,Beverages
+2024-05-13,Vimto 1L,241,6.54,Beverages
+2024-05-20,Vimto 1L,227,6.87,Beverages
+2024-05-27,Vimto 1L,228,6.61,Beverages
+2024-06-03,Vimto 1L,211,6.77,Beverages
+2024-06-10,Vimto 1L,206,7.04,Beverages
+2024-06-17,Vimto 1L,282,6.67,Beverages
+2024-06-24,Vimto 1L,330,6.87,Beverages
+2024-07-01,Vimto 1L,418,7.1,Beverages
+2024-07-08,Vimto 1L,421,6.6,Beverages
+2024-07-15,Vimto 1L,409,6.57,Beverages
+2024-07-22,Vimto 1L,287,6.51,Beverages
+2024-07-29,Vimto 1L,209,6.77,Beverages
+2024-08-05,Vimto 1L,216,6.66,Beverages
+2024-08-12,Vimto 1L,193,6.94,Beverages
+2024-08-19,Vimto 1L,223,6.77,Beverages
+2024-08-26,Vimto 1L,222,7.09,Beverages
+2024-09-02,Vimto 1L,228,6.89,Beverages
+2024-09-09,Vimto 1L,220,7.09,Beverages
+2024-09-16,Vimto 1L,205,6.83,Beverages
+2024-09-23,Vimto 1L,219,7.08,Beverages
+2024-09-30,Vimto 1L,231,6.51,Beverages
+2024-10-07,Vimto 1L,189,6.67,Beverages
+2024-10-14,Vimto 1L,226,6.85,Beverages
+2024-10-21,Vimto 1L,197,6.54,Beverages
+2024-10-28,Vimto 1L,222,6.94,Beverages
+2024-11-04,Vimto 1L,258,6.8,Beverages
+2024-11-11,Vimto 1L,264,6.51,Beverages
+2024-11-18,Vimto 1L,259,6.75,Beverages
+2024-11-25,Vimto 1L,318,6.63,Beverages
+2024-12-02,Vimto 1L,278,7.11,Beverages
+2024-12-09,Vimto 1L,340,6.85,Beverages
+2024-12-16,Vimto 1L,333,7.14,Beverages
+2024-12-23,Vimto 1L,309,6.64,Beverages
+2024-01-01,Head Shoulders 400ml,73,7.79,Personal Care
+2024-01-08,Head Shoulders 400ml,84,7.72,Personal Care
+2024-01-15,Head Shoulders 400ml,96,7.36,Personal Care
+2024-01-22,Head Shoulders 400ml,87,7.7,Personal Care
+2024-01-29,Head Shoulders 400ml,85,7.29,Personal Care
+2024-02-05,Head Shoulders 400ml,81,7.47,Personal Care
+2024-02-12,Head Shoulders 400ml,89,7.87,Personal Care
+2024-02-19,Head Shoulders 400ml,81,7.75,Personal Care
+2024-02-26,Head Shoulders 400ml,80,7.94,Personal Care
+2024-03-04,Head Shoulders 400ml,93,7.64,Personal Care
+2024-03-11,Head Shoulders 400ml,105,7.46,Personal Care
+2024-03-18,Head Shoulders 400ml,143,7.96,Personal Care
+2024-03-25,Head Shoulders 400ml,189,7.61,Personal Care
+2024-04-01,Head Shoulders 400ml,273,7.72,Personal Care
+2024-04-08,Head Shoulders 400ml,197,7.53,Personal Care
+2024-04-15,Head Shoulders 400ml,136,7.49,Personal Care
+2024-04-22,Head Shoulders 400ml,115,7.7,Personal Care
+2024-04-29,Head Shoulders 400ml,92,7.37,Personal Care
+2024-05-06,Head Shoulders 400ml,86,7.93,Personal Care
+2024-05-13,Head Shoulders 400ml,83,7.75,Personal Care
+2024-05-20,Head Shoulders 400ml,75,7.96,Personal Care
+2024-05-27,Head Shoulders 400ml,88,7.4,Personal Care
+2024-06-03,Head Shoulders 400ml,76,7.64,Personal Care
+2024-06-10,Head Shoulders 400ml,86,7.29,Personal Care
+2024-06-17,Head Shoulders 400ml,98,7.91,Personal Care
+2024-06-24,Head Shoulders 400ml,84,7.31,Personal Care
+2024-07-01,Head Shoulders 400ml,93,7.6,Personal Care
+2024-07-08,Head Shoulders 400ml,91,7.61,Personal Care
+2024-07-15,Head Shoulders 400ml,79,7.85,Personal Care
+2024-07-22,Head Shoulders 400ml,97,7.41,Personal Care
+2024-07-29,Head Shoulders 400ml,86,7.51,Personal Care
+2024-08-05,Head Shoulders 400ml,96,7.61,Personal Care
+2024-08-12,Head Shoulders 400ml,95,7.88,Personal Care
+2024-08-19,Head Shoulders 400ml,79,7.82,Personal Care
+2024-08-26,Head Shoulders 400ml,83,7.93,Personal Care
+2024-09-02,Head Shoulders 400ml,85,7.84,Personal Care
+2024-09-09,Head Shoulders 400ml,79,7.45,Personal Care
+2024-09-16,Head Shoulders 400ml,87,7.98,Personal Care
+2024-09-23,Head Shoulders 400ml,85,7.33,Personal Care
+2024-09-30,Head Shoulders 400ml,86,7.48,Personal Care
+2024-10-07,Head Shoulders 400ml,86,7.63,Personal Care
+2024-10-14,Head Shoulders 400ml,84,7.46,Personal Care
+2024-10-21,Head Shoulders 400ml,77,7.75,Personal Care
+2024-10-28,Head Shoulders 400ml,87,7.4,Personal Care
+2024-11-04,Head Shoulders 400ml,92,7.25,Personal Care
+2024-11-11,Head Shoulders 400ml,91,7.76,Personal Care
+2024-11-18,Head Shoulders 400ml,93,7.51,Personal Care
+2024-11-25,Head Shoulders 400ml,89,7.84,Personal Care
+2024-12-02,Head Shoulders 400ml,97,7.6,Personal Care
+2024-12-09,Head Shoulders 400ml,73,7.6,Personal Care
+2024-12-16,Head Shoulders 400ml,87,7.88,Personal Care
+2024-12-23,Head Shoulders 400ml,95,7.55,Personal Care
+2024-01-01,Dove Soap 4pk,101,5.97,Personal Care
+2024-01-08,Dove Soap 4pk,107,5.95,Personal Care
+2024-01-15,Dove Soap 4pk,105,5.79,Personal Care
+2024-01-22,Dove Soap 4pk,99,6.28,Personal Care
+2024-01-29,Dove Soap 4pk,95,6.12,Personal Care
+2024-02-05,Dove Soap 4pk,104,6.21,Personal Care
+2024-02-12,Dove Soap 4pk,111,6.22,Personal Care
+2024-02-19,Dove Soap 4pk,96,5.89,Personal Care
+2024-02-26,Dove Soap 4pk,107,6.16,Personal Care
+2024-03-04,Dove Soap 4pk,111,5.72,Personal Care
+2024-03-11,Dove Soap 4pk,109,6.08,Personal Care
+2024-03-18,Dove Soap 4pk,200,6.3,Personal Care
+2024-03-25,Dove Soap 4pk,245,5.96,Personal Care
+2024-04-01,Dove Soap 4pk,246,6.08,Personal Care
+2024-04-08,Dove Soap 4pk,254,5.97,Personal Care
+2024-04-15,Dove Soap 4pk,187,6.24,Personal Care
+2024-04-22,Dove Soap 4pk,109,6.18,Personal Care
+2024-04-29,Dove Soap 4pk,94,5.92,Personal Care
+2024-05-06,Dove Soap 4pk,89,6.02,Personal Care
+2024-05-13,Dove Soap 4pk,102,6.18,Personal Care
+2024-05-20,Dove Soap 4pk,90,5.75,Personal Care
+2024-05-27,Dove Soap 4pk,111,6.07,Personal Care
+2024-06-03,Dove Soap 4pk,92,6.25,Personal Care
+2024-06-10,Dove Soap 4pk,89,5.98,Personal Care
+2024-06-17,Dove Soap 4pk,93,5.85,Personal Care
+2024-06-24,Dove Soap 4pk,85,6.18,Personal Care
+2024-07-01,Dove Soap 4pk,112,6.11,Personal Care
+2024-07-08,Dove Soap 4pk,90,5.97,Personal Care
+2024-07-15,Dove Soap 4pk,95,6.05,Personal Care
+2024-07-22,Dove Soap 4pk,104,5.95,Personal Care
+2024-07-29,Dove Soap 4pk,93,6.21,Personal Care
+2024-08-05,Dove Soap 4pk,91,5.93,Personal Care
+2024-08-12,Dove Soap 4pk,99,5.84,Personal Care
+2024-08-19,Dove Soap 4pk,102,6.04,Personal Care
+2024-08-26,Dove Soap 4pk,115,5.88,Personal Care
+2024-09-02,Dove Soap 4pk,114,6.09,Personal Care
+2024-09-09,Dove Soap 4pk,93,6.04,Personal Care
+2024-09-16,Dove Soap 4pk,106,6.15,Personal Care
+2024-09-23,Dove Soap 4pk,86,6.06,Personal Care
+2024-09-30,Dove Soap 4pk,100,6.24,Personal Care
+2024-10-07,Dove Soap 4pk,94,6.18,Personal Care
+2024-10-14,Dove Soap 4pk,103,5.91,Personal Care
+2024-10-21,Dove Soap 4pk,104,6.07,Personal Care
+2024-10-28,Dove Soap 4pk,105,6.13,Personal Care
+2024-11-04,Dove Soap 4pk,105,6.2,Personal Care
+2024-11-11,Dove Soap 4pk,104,6.24,Personal Care
+2024-11-18,Dove Soap 4pk,104,5.89,Personal Care
+2024-11-25,Dove Soap 4pk,98,6.05,Personal Care
+2024-12-02,Dove Soap 4pk,107,5.75,Personal Care
+2024-12-09,Dove Soap 4pk,94,6.15,Personal Care
+2024-12-16,Dove Soap 4pk,90,5.78,Personal Care
+2024-12-23,Dove Soap 4pk,101,6.28,Personal Care
+2024-01-01,Lurpak Butter 200g,197,3.44,Dairy
+2024-01-08,Lurpak Butter 200g,214,3.22,Dairy
+2024-01-15,Lurpak Butter 200g,214,3.29,Dairy
+2024-01-22,Lurpak Butter 200g,213,3.38,Dairy
+2024-01-29,Lurpak Butter 200g,186,3.17,Dairy
+2024-02-05,Lurpak Butter 200g,222,3.18,Dairy
+2024-02-12,Lurpak Butter 200g,302,3.42,Dairy
+2024-02-19,Lurpak Butter 200g,431,3.46,Dairy
+2024-02-26,Lurpak Butter 200g,885,3.4,Dairy
+2024-03-04,Lurpak Butter 200g,1497,3.4,Dairy
+2024-03-11,Lurpak Butter 200g,1458,3.31,Dairy
+2024-03-18,Lurpak Butter 200g,1594,3.36,Dairy
+2024-03-25,Lurpak Butter 200g,875,3.33,Dairy
+2024-04-01,Lurpak Butter 200g,489,3.45,Dairy
+2024-04-08,Lurpak Butter 200g,246,3.21,Dairy
+2024-04-15,Lurpak Butter 200g,167,3.43,Dairy
+2024-04-22,Lurpak Butter 200g,199,3.44,Dairy
+2024-04-29,Lurpak Butter 200g,179,3.16,Dairy
+2024-05-06,Lurpak Butter 200g,214,3.44,Dairy
+2024-05-13,Lurpak Butter 200g,183,3.27,Dairy
+2024-05-20,Lurpak Butter 200g,174,3.45,Dairy
+2024-05-27,Lurpak Butter 200g,184,3.3,Dairy
+2024-06-03,Lurpak Butter 200g,171,3.43,Dairy
+2024-06-10,Lurpak Butter 200g,174,3.28,Dairy
+2024-06-17,Lurpak Butter 200g,205,3.38,Dairy
+2024-06-24,Lurpak Butter 200g,221,3.27,Dairy
+2024-07-01,Lurpak Butter 200g,199,3.19,Dairy
+2024-07-08,Lurpak Butter 200g,162,3.17,Dairy
+2024-07-15,Lurpak Butter 200g,146,3.27,Dairy
+2024-07-22,Lurpak Butter 200g,144,3.15,Dairy
+2024-07-29,Lurpak Butter 200g,141,3.28,Dairy
+2024-08-05,Lurpak Butter 200g,188,3.42,Dairy
+2024-08-12,Lurpak Butter 200g,163,3.36,Dairy
+2024-08-19,Lurpak Butter 200g,198,3.46,Dairy
+2024-08-26,Lurpak Butter 200g,187,3.27,Dairy
+2024-09-02,Lurpak Butter 200g,177,3.18,Dairy
+2024-09-09,Lurpak Butter 200g,215,3.29,Dairy
+2024-09-16,Lurpak Butter 200g,205,3.35,Dairy
+2024-09-23,Lurpak Butter 200g,201,3.14,Dairy
+2024-09-30,Lurpak Butter 200g,212,3.22,Dairy
+2024-10-07,Lurpak Butter 200g,173,3.32,Dairy
+2024-10-14,Lurpak Butter 200g,170,3.39,Dairy
+2024-10-21,Lurpak Butter 200g,178,3.21,Dairy
+2024-10-28,Lurpak Butter 200g,217,3.24,Dairy
+2024-11-04,Lurpak Butter 200g,174,3.43,Dairy
+2024-11-11,Lurpak Butter 200g,166,3.42,Dairy
+2024-11-18,Lurpak Butter 200g,174,3.18,Dairy
+2024-11-25,Lurpak Butter 200g,180,3.19,Dairy
+2024-12-02,Lurpak Butter 200g,204,3.14,Dairy
+2024-12-09,Lurpak Butter 200g,167,3.4,Dairy
+2024-12-16,Lurpak Butter 200g,180,3.24,Dairy
+2024-12-23,Lurpak Butter 200g,176,3.15,Dairy
+2024-01-01,Puck Cream 500g,236,3.81,Dairy
+2024-01-08,Puck Cream 500g,236,3.79,Dairy
+2024-01-15,Puck Cream 500g,238,3.81,Dairy
+2024-01-22,Puck Cream 500g,194,3.8,Dairy
+2024-01-29,Puck Cream 500g,249,3.63,Dairy
+2024-02-05,Puck Cream 500g,239,3.94,Dairy
+2024-02-12,Puck Cream 500g,300,3.78,Dairy
+2024-02-19,Puck Cream 500g,519,3.63,Dairy
+2024-02-26,Puck Cream 500g,870,3.76,Dairy
+2024-03-04,Puck Cream 500g,1858,3.8,Dairy
+2024-03-11,Puck Cream 500g,2163,3.64,Dairy
+2024-03-18,Puck Cream 500g,1594,3.84,Dairy
+2024-03-25,Puck Cream 500g,816,3.71,Dairy
+2024-04-01,Puck Cream 500g,523,3.82,Dairy
+2024-04-08,Puck Cream 500g,298,3.99,Dairy
+2024-04-15,Puck Cream 500g,222,3.78,Dairy
+2024-04-22,Puck Cream 500g,227,3.65,Dairy
+2024-04-29,Puck Cream 500g,233,3.93,Dairy
+2024-05-06,Puck Cream 500g,230,3.9,Dairy
+2024-05-13,Puck Cream 500g,235,3.69,Dairy
+2024-05-20,Puck Cream 500g,217,3.7,Dairy
+2024-05-27,Puck Cream 500g,209,3.78,Dairy
+2024-06-03,Puck Cream 500g,214,3.65,Dairy
+2024-06-10,Puck Cream 500g,215,3.86,Dairy
+2024-06-17,Puck Cream 500g,212,3.67,Dairy
+2024-06-24,Puck Cream 500g,248,3.64,Dairy
+2024-07-01,Puck Cream 500g,230,3.65,Dairy
+2024-07-08,Puck Cream 500g,164,3.89,Dairy
+2024-07-15,Puck Cream 500g,180,3.82,Dairy
+2024-07-22,Puck Cream 500g,147,3.82,Dairy
+2024-07-29,Puck Cream 500g,157,3.66,Dairy
+2024-08-05,Puck Cream 500g,179,3.86,Dairy
+2024-08-12,Puck Cream 500g,225,3.94,Dairy
+2024-08-19,Puck Cream 500g,235,3.98,Dairy
+2024-08-26,Puck Cream 500g,227,3.74,Dairy
+2024-09-02,Puck Cream 500g,225,3.69,Dairy
+2024-09-09,Puck Cream 500g,230,3.7,Dairy
+2024-09-16,Puck Cream 500g,194,3.93,Dairy
+2024-09-23,Puck Cream 500g,211,3.9,Dairy
+2024-09-30,Puck Cream 500g,225,3.92,Dairy
+2024-10-07,Puck Cream 500g,243,3.98,Dairy
+2024-10-14,Puck Cream 500g,241,3.84,Dairy
+2024-10-21,Puck Cream 500g,229,3.62,Dairy
+2024-10-28,Puck Cream 500g,248,3.93,Dairy
+2024-11-04,Puck Cream 500g,205,3.68,Dairy
+2024-11-11,Puck Cream 500g,233,3.73,Dairy
+2024-11-18,Puck Cream 500g,209,3.61,Dairy
+2024-11-25,Puck Cream 500g,244,3.83,Dairy
+2024-12-02,Puck Cream 500g,213,3.66,Dairy
+2024-12-09,Puck Cream 500g,229,3.62,Dairy
+2024-12-16,Puck Cream 500g,236,3.69,Dairy
+2024-12-23,Puck Cream 500g,215,3.74,Dairy
+2024-01-01,Almarai Milk 1L,346,1.84,Dairy
+2024-01-08,Almarai Milk 1L,390,1.81,Dairy
+2024-01-15,Almarai Milk 1L,315,1.72,Dairy
+2024-01-22,Almarai Milk 1L,323,1.82,Dairy
+2024-01-29,Almarai Milk 1L,379,1.76,Dairy
+2024-02-05,Almarai Milk 1L,377,1.8,Dairy
+2024-02-12,Almarai Milk 1L,480,1.76,Dairy
+2024-02-19,Almarai Milk 1L,803,1.73,Dairy
+2024-02-26,Almarai Milk 1L,1403,1.76,Dairy
+2024-03-04,Almarai Milk 1L,3034,1.8,Dairy
+2024-03-11,Almarai Milk 1L,3310,1.72,Dairy
+2024-03-18,Almarai Milk 1L,2889,1.82,Dairy
+2024-03-25,Almarai Milk 1L,1309,1.76,Dairy
+2024-04-01,Almarai Milk 1L,752,1.73,Dairy
+2024-04-08,Almarai Milk 1L,477,1.77,Dairy
+2024-04-15,Almarai Milk 1L,307,1.84,Dairy
+2024-04-22,Almarai Milk 1L,325,1.78,Dairy
+2024-04-29,Almarai Milk 1L,382,1.8,Dairy
+2024-05-06,Almarai Milk 1L,396,1.86,Dairy
+2024-05-13,Almarai Milk 1L,314,1.87,Dairy
+2024-05-20,Almarai Milk 1L,311,1.71,Dairy
+2024-05-27,Almarai Milk 1L,405,1.87,Dairy
+2024-06-03,Almarai Milk 1L,368,1.81,Dairy
+2024-06-10,Almarai Milk 1L,383,1.79,Dairy
+2024-06-17,Almarai Milk 1L,318,1.71,Dairy
+2024-06-24,Almarai Milk 1L,341,1.85,Dairy
+2024-07-01,Almarai Milk 1L,354,1.86,Dairy
+2024-07-08,Almarai Milk 1L,345,1.73,Dairy
+2024-07-15,Almarai Milk 1L,298,1.75,Dairy
+2024-07-22,Almarai Milk 1L,240,1.8,Dairy
+2024-07-29,Almarai Milk 1L,262,1.77,Dairy
+2024-08-05,Almarai Milk 1L,291,1.77,Dairy
+2024-08-12,Almarai Milk 1L,308,1.8,Dairy
+2024-08-19,Almarai Milk 1L,318,1.8,Dairy
+2024-08-26,Almarai Milk 1L,404,1.77,Dairy
+2024-09-02,Almarai Milk 1L,385,1.86,Dairy
+2024-09-09,Almarai Milk 1L,394,1.75,Dairy
+2024-09-16,Almarai Milk 1L,322,1.75,Dairy
+2024-09-23,Almarai Milk 1L,371,1.85,Dairy
+2024-09-30,Almarai Milk 1L,377,1.74,Dairy
+2024-10-07,Almarai Milk 1L,389,1.8,Dairy
+2024-10-14,Almarai Milk 1L,387,1.85,Dairy
+2024-10-21,Almarai Milk 1L,354,1.88,Dairy
+2024-10-28,Almarai Milk 1L,367,1.82,Dairy
+2024-11-04,Almarai Milk 1L,373,1.87,Dairy
+2024-11-11,Almarai Milk 1L,374,1.74,Dairy
+2024-11-18,Almarai Milk 1L,313,1.79,Dairy
+2024-11-25,Almarai Milk 1L,339,1.76,Dairy
+2024-12-02,Almarai Milk 1L,312,1.8,Dairy
+2024-12-09,Almarai Milk 1L,340,1.79,Dairy
+2024-12-16,Almarai Milk 1L,312,1.86,Dairy
+2024-12-23,Almarai Milk 1L,314,1.87,Dairy
+2024-01-01,Dettol Cleaner 1L,138,4.25,Cleaning
+2024-01-08,Dettol Cleaner 1L,125,4.18,Cleaning
+2024-01-15,Dettol Cleaner 1L,127,4.32,Cleaning
+2024-01-22,Dettol Cleaner 1L,140,4.18,Cleaning
+2024-01-29,Dettol Cleaner 1L,137,4.26,Cleaning
+2024-02-05,Dettol Cleaner 1L,118,4.19,Cleaning
+2024-02-12,Dettol Cleaner 1L,112,4.02,Cleaning
+2024-02-19,Dettol Cleaner 1L,110,4.37,Cleaning
+2024-02-26,Dettol Cleaner 1L,119,4.29,Cleaning
+2024-03-04,Dettol Cleaner 1L,125,4.06,Cleaning
+2024-03-11,Dettol Cleaner 1L,116,4.17,Cleaning
+2024-03-18,Dettol Cleaner 1L,123,4.21,Cleaning
+2024-03-25,Dettol Cleaner 1L,112,4.15,Cleaning
+2024-04-01,Dettol Cleaner 1L,117,4.16,Cleaning
+2024-04-08,Dettol Cleaner 1L,119,4.24,Cleaning
+2024-04-15,Dettol Cleaner 1L,136,4.26,Cleaning
+2024-04-22,Dettol Cleaner 1L,109,4.03,Cleaning
+2024-04-29,Dettol Cleaner 1L,132,4.11,Cleaning
+2024-05-06,Dettol Cleaner 1L,133,4.27,Cleaning
+2024-05-13,Dettol Cleaner 1L,140,4.36,Cleaning
+2024-05-20,Dettol Cleaner 1L,136,4.23,Cleaning
+2024-05-27,Dettol Cleaner 1L,159,4.14,Cleaning
+2024-06-03,Dettol Cleaner 1L,244,4.28,Cleaning
+2024-06-10,Dettol Cleaner 1L,242,4.24,Cleaning
+2024-06-17,Dettol Cleaner 1L,242,4.12,Cleaning
+2024-06-24,Dettol Cleaner 1L,172,4.32,Cleaning
+2024-07-01,Dettol Cleaner 1L,156,4.27,Cleaning
+2024-07-08,Dettol Cleaner 1L,137,4.3,Cleaning
+2024-07-15,Dettol Cleaner 1L,132,4.21,Cleaning
+2024-07-22,Dettol Cleaner 1L,130,4.17,Cleaning
+2024-07-29,Dettol Cleaner 1L,120,4.14,Cleaning
+2024-08-05,Dettol Cleaner 1L,113,4.08,Cleaning
+2024-08-12,Dettol Cleaner 1L,142,4.19,Cleaning
+2024-08-19,Dettol Cleaner 1L,115,4.05,Cleaning
+2024-08-26,Dettol Cleaner 1L,109,4.34,Cleaning
+2024-09-02,Dettol Cleaner 1L,110,4.31,Cleaning
+2024-09-09,Dettol Cleaner 1L,138,4.36,Cleaning
+2024-09-16,Dettol Cleaner 1L,108,4.13,Cleaning
+2024-09-23,Dettol Cleaner 1L,135,4.05,Cleaning
+2024-09-30,Dettol Cleaner 1L,120,4.06,Cleaning
+2024-10-07,Dettol Cleaner 1L,137,4.31,Cleaning
+2024-10-14,Dettol Cleaner 1L,137,4.06,Cleaning
+2024-10-21,Dettol Cleaner 1L,123,4.16,Cleaning
+2024-10-28,Dettol Cleaner 1L,132,4.09,Cleaning
+2024-11-04,Dettol Cleaner 1L,123,4.11,Cleaning
+2024-11-11,Dettol Cleaner 1L,134,4.18,Cleaning
+2024-11-18,Dettol Cleaner 1L,126,4.12,Cleaning
+2024-11-25,Dettol Cleaner 1L,137,4.19,Cleaning
+2024-12-02,Dettol Cleaner 1L,138,4.14,Cleaning
+2024-12-09,Dettol Cleaner 1L,142,4.4,Cleaning
+2024-12-16,Dettol Cleaner 1L,124,4.11,Cleaning
+2024-12-23,Dettol Cleaner 1L,121,4.21,Cleaning
+2024-01-01,Lays Classic 160g,331,1.55,Snacks
+2024-01-08,Lays Classic 160g,316,1.45,Snacks
+2024-01-15,Lays Classic 160g,268,1.52,Snacks
+2024-01-22,Lays Classic 160g,323,1.51,Snacks
+2024-01-29,Lays Classic 160g,255,1.55,Snacks
+2024-02-05,Lays Classic 160g,321,1.47,Snacks
+2024-02-12,Lays Classic 160g,425,1.47,Snacks
+2024-02-19,Lays Classic 160g,674,1.45,Snacks
+2024-02-26,Lays Classic 160g,793,1.57,Snacks
+2024-03-04,Lays Classic 160g,930,1.49,Snacks
+2024-03-11,Lays Classic 160g,970,1.43,Snacks
+2024-03-18,Lays Classic 160g,922,1.5,Snacks
+2024-03-25,Lays Classic 160g,828,1.57,Snacks
+2024-04-01,Lays Classic 160g,782,1.43,Snacks
+2024-04-08,Lays Classic 160g,749,1.55,Snacks
+2024-04-15,Lays Classic 160g,537,1.54,Snacks
+2024-04-22,Lays Classic 160g,325,1.47,Snacks
+2024-04-29,Lays Classic 160g,319,1.53,Snacks
+2024-05-06,Lays Classic 160g,259,1.53,Snacks
+2024-05-13,Lays Classic 160g,286,1.43,Snacks
+2024-05-20,Lays Classic 160g,290,1.46,Snacks
+2024-05-27,Lays Classic 160g,456,1.51,Snacks
+2024-06-03,Lays Classic 160g,531,1.5,Snacks
+2024-06-10,Lays Classic 160g,512,1.47,Snacks
+2024-06-17,Lays Classic 160g,467,1.43,Snacks
+2024-06-24,Lays Classic 160g,404,1.54,Snacks
+2024-07-01,Lays Classic 160g,311,1.44,Snacks
+2024-07-08,Lays Classic 160g,276,1.51,Snacks
+2024-07-15,Lays Classic 160g,186,1.5,Snacks
+2024-07-22,Lays Classic 160g,174,1.45,Snacks
+2024-07-29,Lays Classic 160g,213,1.52,Snacks
+2024-08-05,Lays Classic 160g,227,1.49,Snacks
+2024-08-12,Lays Classic 160g,289,1.44,Snacks
+2024-08-19,Lays Classic 160g,331,1.44,Snacks
+2024-08-26,Lays Classic 160g,292,1.5,Snacks
+2024-09-02,Lays Classic 160g,332,1.51,Snacks
+2024-09-09,Lays Classic 160g,280,1.5,Snacks
+2024-09-16,Lays Classic 160g,302,1.57,Snacks
+2024-09-23,Lays Classic 160g,269,1.43,Snacks
+2024-09-30,Lays Classic 160g,315,1.48,Snacks
+2024-10-07,Lays Classic 160g,310,1.52,Snacks
+2024-10-14,Lays Classic 160g,314,1.54,Snacks
+2024-10-21,Lays Classic 160g,275,1.43,Snacks
+2024-10-28,Lays Classic 160g,294,1.55,Snacks
+2024-11-04,Lays Classic 160g,284,1.54,Snacks
+2024-11-11,Lays Classic 160g,361,1.53,Snacks
+2024-11-18,Lays Classic 160g,431,1.55,Snacks
+2024-11-25,Lays Classic 160g,403,1.54,Snacks
+2024-12-02,Lays Classic 160g,432,1.47,Snacks
+2024-12-09,Lays Classic 160g,369,1.45,Snacks
+2024-12-16,Lays Classic 160g,349,1.57,Snacks
+2024-12-23,Lays Classic 160g,408,1.57,Snacks
+2024-01-01,Tang Orange 1kg,233,2.05,Beverages
+2024-01-08,Tang Orange 1kg,247,2.04,Beverages
+2024-01-15,Tang Orange 1kg,220,2.16,Beverages
+2024-01-22,Tang Orange 1kg,255,2.06,Beverages
+2024-01-29,Tang Orange 1kg,204,2.07,Beverages
+2024-02-05,Tang Orange 1kg,257,2.15,Beverages
+2024-02-12,Tang Orange 1kg,349,2.08,Beverages
+2024-02-19,Tang Orange 1kg,544,2.1,Beverages
+2024-02-26,Tang Orange 1kg,915,2.19,Beverages
+2024-03-04,Tang Orange 1kg,1851,2.16,Beverages
+2024-03-11,Tang Orange 1kg,2704,2.01,Beverages
+2024-03-18,Tang Orange 1kg,3480,2.17,Beverages
+2024-03-25,Tang Orange 1kg,2273,2.06,Beverages
+2024-04-01,Tang Orange 1kg,1287,2.13,Beverages
+2024-04-08,Tang Orange 1kg,707,2.12,Beverages
+2024-04-15,Tang Orange 1kg,398,2.14,Beverages
+2024-04-22,Tang Orange 1kg,276,2.0,Beverages
+2024-04-29,Tang Orange 1kg,256,2.07,Beverages
+2024-05-06,Tang Orange 1kg,264,2.05,Beverages
+2024-05-13,Tang Orange 1kg,263,2.19,Beverages
+2024-05-20,Tang Orange 1kg,201,2.13,Beverages
+2024-05-27,Tang Orange 1kg,221,2.16,Beverages
+2024-06-03,Tang Orange 1kg,242,2.2,Beverages
+2024-06-10,Tang Orange 1kg,205,2.12,Beverages
+2024-06-17,Tang Orange 1kg,292,2.0,Beverages
+2024-06-24,Tang Orange 1kg,303,2.16,Beverages
+2024-07-01,Tang Orange 1kg,410,2.08,Beverages
+2024-07-08,Tang Orange 1kg,516,2.12,Beverages
+2024-07-15,Tang Orange 1kg,450,2.19,Beverages
+2024-07-22,Tang Orange 1kg,335,2.16,Beverages
+2024-07-29,Tang Orange 1kg,275,2.11,Beverages
+2024-08-05,Tang Orange 1kg,223,2.13,Beverages
+2024-08-12,Tang Orange 1kg,213,2.02,Beverages
+2024-08-19,Tang Orange 1kg,246,2.1,Beverages
+2024-08-26,Tang Orange 1kg,222,2.11,Beverages
+2024-09-02,Tang Orange 1kg,214,2.05,Beverages
+2024-09-09,Tang Orange 1kg,226,2.2,Beverages
+2024-09-16,Tang Orange 1kg,215,2.19,Beverages
+2024-09-23,Tang Orange 1kg,229,2.02,Beverages
+2024-09-30,Tang Orange 1kg,254,2.09,Beverages
+2024-10-07,Tang Orange 1kg,258,2.09,Beverages
+2024-10-14,Tang Orange 1kg,202,2.14,Beverages
+2024-10-21,Tang Orange 1kg,254,2.06,Beverages
+2024-10-28,Tang Orange 1kg,219,2.01,Beverages
+2024-11-04,Tang Orange 1kg,253,2.18,Beverages
+2024-11-11,Tang Orange 1kg,320,2.14,Beverages
+2024-11-18,Tang Orange 1kg,371,2.13,Beverages
+2024-11-25,Tang Orange 1kg,400,2.1,Beverages
+2024-12-02,Tang Orange 1kg,308,2.04,Beverages
+2024-12-09,Tang Orange 1kg,302,2.16,Beverages
+2024-12-16,Tang Orange 1kg,275,2.11,Beverages
+2024-12-23,Tang Orange 1kg,309,2.16,Beverages
+2024-01-01,Goody Spaghetti 500g,183,1.21,Dry Goods
+2024-01-08,Goody Spaghetti 500g,158,1.18,Dry Goods
+2024-01-15,Goody Spaghetti 500g,207,1.23,Dry Goods
+2024-01-22,Goody Spaghetti 500g,181,1.23,Dry Goods
+2024-01-29,Goody Spaghetti 500g,197,1.15,Dry Goods
+2024-02-05,Goody Spaghetti 500g,206,1.22,Dry Goods
+2024-02-12,Goody Spaghetti 500g,241,1.22,Dry Goods
+2024-02-19,Goody Spaghetti 500g,355,1.25,Dry Goods
+2024-02-26,Goody Spaghetti 500g,777,1.22,Dry Goods
+2024-03-04,Goody Spaghetti 500g,1303,1.26,Dry Goods
+2024-03-11,Goody Spaghetti 500g,1544,1.25,Dry Goods
+2024-03-18,Goody Spaghetti 500g,1293,1.15,Dry Goods
+2024-03-25,Goody Spaghetti 500g,688,1.16,Dry Goods
+2024-04-01,Goody Spaghetti 500g,390,1.23,Dry Goods
+2024-04-08,Goody Spaghetti 500g,245,1.25,Dry Goods
+2024-04-15,Goody Spaghetti 500g,201,1.24,Dry Goods
+2024-04-22,Goody Spaghetti 500g,167,1.22,Dry Goods
+2024-04-29,Goody Spaghetti 500g,183,1.16,Dry Goods
+2024-05-06,Goody Spaghetti 500g,169,1.2,Dry Goods
+2024-05-13,Goody Spaghetti 500g,180,1.16,Dry Goods
+2024-05-20,Goody Spaghetti 500g,233,1.16,Dry Goods
+2024-05-27,Goody Spaghetti 500g,269,1.23,Dry Goods
+2024-06-03,Goody Spaghetti 500g,318,1.24,Dry Goods
+2024-06-10,Goody Spaghetti 500g,367,1.24,Dry Goods
+2024-06-17,Goody Spaghetti 500g,265,1.15,Dry Goods
+2024-06-24,Goody Spaghetti 500g,268,1.21,Dry Goods
+2024-07-01,Goody Spaghetti 500g,215,1.23,Dry Goods
+2024-07-08,Goody Spaghetti 500g,175,1.22,Dry Goods
+2024-07-15,Goody Spaghetti 500g,180,1.22,Dry Goods
+2024-07-22,Goody Spaghetti 500g,169,1.25,Dry Goods
+2024-07-29,Goody Spaghetti 500g,179,1.24,Dry Goods
+2024-08-05,Goody Spaghetti 500g,190,1.18,Dry Goods
+2024-08-12,Goody Spaghetti 500g,157,1.15,Dry Goods
+2024-08-19,Goody Spaghetti 500g,177,1.2,Dry Goods
+2024-08-26,Goody Spaghetti 500g,164,1.21,Dry Goods
+2024-09-02,Goody Spaghetti 500g,170,1.23,Dry Goods
+2024-09-09,Goody Spaghetti 500g,193,1.24,Dry Goods
+2024-09-16,Goody Spaghetti 500g,206,1.16,Dry Goods
+2024-09-23,Goody Spaghetti 500g,173,1.21,Dry Goods
+2024-09-30,Goody Spaghetti 500g,170,1.2,Dry Goods
+2024-10-07,Goody Spaghetti 500g,167,1.17,Dry Goods
+2024-10-14,Goody Spaghetti 500g,158,1.17,Dry Goods
+2024-10-21,Goody Spaghetti 500g,174,1.21,Dry Goods
+2024-10-28,Goody Spaghetti 500g,166,1.24,Dry Goods
+2024-11-04,Goody Spaghetti 500g,162,1.18,Dry Goods
+2024-11-11,Goody Spaghetti 500g,184,1.18,Dry Goods
+2024-11-18,Goody Spaghetti 500g,194,1.2,Dry Goods
+2024-11-25,Goody Spaghetti 500g,181,1.2,Dry Goods
+2024-12-02,Goody Spaghetti 500g,170,1.14,Dry Goods
+2024-12-09,Goody Spaghetti 500g,204,1.2,Dry Goods
+2024-12-16,Goody Spaghetti 500g,205,1.17,Dry Goods
+2024-12-23,Goody Spaghetti 500g,172,1.15,Dry Goods
+2024-01-01,Heinz Ketchup 397g,135,2.18,Canned Goods
+2024-01-08,Heinz Ketchup 397g,141,2.09,Canned Goods
+2024-01-15,Heinz Ketchup 397g,136,2.17,Canned Goods
+2024-01-22,Heinz Ketchup 397g,132,2.18,Canned Goods
+2024-01-29,Heinz Ketchup 397g,144,2.16,Canned Goods
+2024-02-05,Heinz Ketchup 397g,130,2.08,Canned Goods
+2024-02-12,Heinz Ketchup 397g,138,2.04,Canned Goods
+2024-02-19,Heinz Ketchup 397g,137,2.01,Canned Goods
+2024-02-26,Heinz Ketchup 397g,135,2.16,Canned Goods
+2024-03-04,Heinz Ketchup 397g,126,2.2,Canned Goods
+2024-03-11,Heinz Ketchup 397g,142,2.02,Canned Goods
+2024-03-18,Heinz Ketchup 397g,154,2.08,Canned Goods
+2024-03-25,Heinz Ketchup 397g,147,2.07,Canned Goods
+2024-04-01,Heinz Ketchup 397g,153,2.15,Canned Goods
+2024-04-08,Heinz Ketchup 397g,123,2.1,Canned Goods
+2024-04-15,Heinz Ketchup 397g,135,2.0,Canned Goods
+2024-04-22,Heinz Ketchup 397g,120,2.06,Canned Goods
+2024-04-29,Heinz Ketchup 397g,134,2.09,Canned Goods
+2024-05-06,Heinz Ketchup 397g,139,2.1,Canned Goods
+2024-05-13,Heinz Ketchup 397g,128,2.12,Canned Goods
+2024-05-20,Heinz Ketchup 397g,121,2.2,Canned Goods
+2024-05-27,Heinz Ketchup 397g,145,2.06,Canned Goods
+2024-06-03,Heinz Ketchup 397g,128,2.17,Canned Goods
+2024-06-10,Heinz Ketchup 397g,136,2.14,Canned Goods
+2024-06-17,Heinz Ketchup 397g,127,2.17,Canned Goods
+2024-06-24,Heinz Ketchup 397g,130,2.14,Canned Goods
+2024-07-01,Heinz Ketchup 397g,154,2.12,Canned Goods
+2024-07-08,Heinz Ketchup 397g,147,2.15,Canned Goods
+2024-07-15,Heinz Ketchup 397g,143,2.0,Canned Goods
+2024-07-22,Heinz Ketchup 397g,134,2.2,Canned Goods
+2024-07-29,Heinz Ketchup 397g,146,2.16,Canned Goods
+2024-08-05,Heinz Ketchup 397g,138,2.15,Canned Goods
+2024-08-12,Heinz Ketchup 397g,138,2.03,Canned Goods
+2024-08-19,Heinz Ketchup 397g,140,2.13,Canned Goods
+2024-08-26,Heinz Ketchup 397g,149,2.03,Canned Goods
+2024-09-02,Heinz Ketchup 397g,142,2.0,Canned Goods
+2024-09-09,Heinz Ketchup 397g,153,2.02,Canned Goods
+2024-09-16,Heinz Ketchup 397g,116,2.06,Canned Goods
+2024-09-23,Heinz Ketchup 397g,121,2.14,Canned Goods
+2024-09-30,Heinz Ketchup 397g,131,2.16,Canned Goods
+2024-10-07,Heinz Ketchup 397g,152,2.18,Canned Goods
+2024-10-14,Heinz Ketchup 397g,145,2.01,Canned Goods
+2024-10-21,Heinz Ketchup 397g,120,2.04,Canned Goods
+2024-10-28,Heinz Ketchup 397g,128,2.13,Canned Goods
+2024-11-04,Heinz Ketchup 397g,136,2.06,Canned Goods
+2024-11-11,Heinz Ketchup 397g,122,2.19,Canned Goods
+2024-11-18,Heinz Ketchup 397g,129,2.07,Canned Goods
+2024-11-25,Heinz Ketchup 397g,146,2.15,Canned Goods
+2024-12-02,Heinz Ketchup 397g,141,2.14,Canned Goods
+2024-12-09,Heinz Ketchup 397g,139,2.04,Canned Goods
+2024-12-16,Heinz Ketchup 397g,125,2.11,Canned Goods
+2024-12-23,Heinz Ketchup 397g,124,2.2,Canned Goods
+2024-01-01,Oreo Original 137g,150,1.17,Snacks
+2024-01-08,Oreo Original 137g,146,1.22,Snacks
+2024-01-15,Oreo Original 137g,151,1.18,Snacks
+2024-01-22,Oreo Original 137g,181,1.24,Snacks
+2024-01-29,Oreo Original 137g,149,1.15,Snacks
+2024-02-05,Oreo Original 137g,168,1.19,Snacks
+2024-02-12,Oreo Original 137g,248,1.24,Snacks
+2024-02-19,Oreo Original 137g,377,1.24,Snacks
+2024-02-26,Oreo Original 137g,418,1.17,Snacks
+2024-03-04,Oreo Original 137g,596,1.18,Snacks
+2024-03-11,Oreo Original 137g,551,1.17,Snacks
+2024-03-18,Oreo Original 137g,583,1.16,Snacks
+2024-03-25,Oreo Original 137g,502,1.25,Snacks
+2024-04-01,Oreo Original 137g,474,1.16,Snacks
+2024-04-08,Oreo Original 137g,378,1.21,Snacks
+2024-04-15,Oreo Original 137g,262,1.22,Snacks
+2024-04-22,Oreo Original 137g,203,1.22,Snacks
+2024-04-29,Oreo Original 137g,139,1.19,Snacks
+2024-05-06,Oreo Original 137g,170,1.15,Snacks
+2024-05-13,Oreo Original 137g,173,1.14,Snacks
+2024-05-20,Oreo Original 137g,186,1.25,Snacks
+2024-05-27,Oreo Original 137g,222,1.25,Snacks
+2024-06-03,Oreo Original 137g,305,1.2,Snacks
+2024-06-10,Oreo Original 137g,291,1.26,Snacks
+2024-06-17,Oreo Original 137g,260,1.22,Snacks
+2024-06-24,Oreo Original 137g,257,1.15,Snacks
+2024-07-01,Oreo Original 137g,178,1.2,Snacks
+2024-07-08,Oreo Original 137g,145,1.25,Snacks
+2024-07-15,Oreo Original 137g,135,1.16,Snacks
+2024-07-22,Oreo Original 137g,116,1.16,Snacks
+2024-07-29,Oreo Original 137g,135,1.26,Snacks
+2024-08-05,Oreo Original 137g,132,1.2,Snacks
+2024-08-12,Oreo Original 137g,172,1.26,Snacks
+2024-08-19,Oreo Original 137g,180,1.25,Snacks
+2024-08-26,Oreo Original 137g,136,1.21,Snacks
+2024-09-02,Oreo Original 137g,141,1.26,Snacks
+2024-09-09,Oreo Original 137g,150,1.26,Snacks
+2024-09-16,Oreo Original 137g,162,1.2,Snacks
+2024-09-23,Oreo Original 137g,181,1.24,Snacks
+2024-09-30,Oreo Original 137g,158,1.16,Snacks
+2024-10-07,Oreo Original 137g,141,1.16,Snacks
+2024-10-14,Oreo Original 137g,158,1.17,Snacks
+2024-10-21,Oreo Original 137g,145,1.23,Snacks
+2024-10-28,Oreo Original 137g,174,1.21,Snacks
+2024-11-04,Oreo Original 137g,187,1.16,Snacks
+2024-11-11,Oreo Original 137g,223,1.25,Snacks
+2024-11-18,Oreo Original 137g,251,1.2,Snacks
+2024-11-25,Oreo Original 137g,224,1.22,Snacks
+2024-12-02,Oreo Original 137g,219,1.16,Snacks
+2024-12-09,Oreo Original 137g,223,1.17,Snacks
+2024-12-16,Oreo Original 137g,207,1.17,Snacks
+2024-12-23,Oreo Original 137g,241,1.25,Snacks
+2024-01-01,Del Monte Corn 340g,85,1.53,Canned Goods
+2024-01-08,Del Monte Corn 340g,77,1.52,Canned Goods
+2024-01-15,Del Monte Corn 340g,95,1.43,Canned Goods
+2024-01-22,Del Monte Corn 340g,80,1.47,Canned Goods
+2024-01-29,Del Monte Corn 340g,87,1.5,Canned Goods
+2024-02-05,Del Monte Corn 340g,101,1.53,Canned Goods
+2024-02-12,Del Monte Corn 340g,85,1.44,Canned Goods
+2024-02-19,Del Monte Corn 340g,101,1.47,Canned Goods
+2024-02-26,Del Monte Corn 340g,93,1.46,Canned Goods
+2024-03-04,Del Monte Corn 340g,80,1.45,Canned Goods
+2024-03-11,Del Monte Corn 340g,97,1.52,Canned Goods
+2024-03-18,Del Monte Corn 340g,88,1.51,Canned Goods
+2024-03-25,Del Monte Corn 340g,89,1.51,Canned Goods
+2024-04-01,Del Monte Corn 340g,94,1.46,Canned Goods
+2024-04-08,Del Monte Corn 340g,83,1.54,Canned Goods
+2024-04-15,Del Monte Corn 340g,100,1.44,Canned Goods
+2024-04-22,Del Monte Corn 340g,89,1.53,Canned Goods
+2024-04-29,Del Monte Corn 340g,79,1.51,Canned Goods
+2024-05-06,Del Monte Corn 340g,78,1.51,Canned Goods
+2024-05-13,Del Monte Corn 340g,90,1.51,Canned Goods
+2024-05-20,Del Monte Corn 340g,81,1.47,Canned Goods
+2024-05-27,Del Monte Corn 340g,91,1.44,Canned Goods
+2024-06-03,Del Monte Corn 340g,82,1.51,Canned Goods
+2024-06-10,Del Monte Corn 340g,79,1.5,Canned Goods
+2024-06-17,Del Monte Corn 340g,98,1.49,Canned Goods
+2024-06-24,Del Monte Corn 340g,90,1.49,Canned Goods
+2024-07-01,Del Monte Corn 340g,78,1.49,Canned Goods
+2024-07-08,Del Monte Corn 340g,98,1.53,Canned Goods
+2024-07-15,Del Monte Corn 340g,87,1.55,Canned Goods
+2024-07-22,Del Monte Corn 340g,97,1.51,Canned Goods
+2024-07-29,Del Monte Corn 340g,78,1.48,Canned Goods
+2024-08-05,Del Monte Corn 340g,78,1.57,Canned Goods
+2024-08-12,Del Monte Corn 340g,102,1.44,Canned Goods
+2024-08-19,Del Monte Corn 340g,102,1.43,Canned Goods
+2024-08-26,Del Monte Corn 340g,88,1.54,Canned Goods
+2024-09-02,Del Monte Corn 340g,97,1.57,Canned Goods
+2024-09-09,Del Monte Corn 340g,94,1.49,Canned Goods
+2024-09-16,Del Monte Corn 340g,103,1.48,Canned Goods
+2024-09-23,Del Monte Corn 340g,100,1.56,Canned Goods
+2024-09-30,Del Monte Corn 340g,87,1.53,Canned Goods
+2024-10-07,Del Monte Corn 340g,94,1.51,Canned Goods
+2024-10-14,Del Monte Corn 340g,94,1.48,Canned Goods
+2024-10-21,Del Monte Corn 340g,81,1.51,Canned Goods
+2024-10-28,Del Monte Corn 340g,91,1.53,Canned Goods
+2024-11-04,Del Monte Corn 340g,83,1.43,Canned Goods
+2024-11-11,Del Monte Corn 340g,77,1.47,Canned Goods
+2024-11-18,Del Monte Corn 340g,95,1.51,Canned Goods
+2024-11-25,Del Monte Corn 340g,91,1.55,Canned Goods
+2024-12-02,Del Monte Corn 340g,83,1.48,Canned Goods
+2024-12-09,Del Monte Corn 340g,84,1.57,Canned Goods
+2024-12-16,Del Monte Corn 340g,96,1.44,Canned Goods
+2024-12-23,Del Monte Corn 340g,98,1.49,Canned Goods
+2024-01-01,Kitkat 4 Finger,49,0.73,Snacks
+2024-01-08,Kitkat 4 Finger,38,0.68,Snacks
+2024-01-15,Kitkat 4 Finger,40,0.67,Snacks
+2024-01-22,Kitkat 4 Finger,46,0.71,Snacks
+2024-01-29,Kitkat 4 Finger,39,0.72,Snacks
+2024-02-05,Kitkat 4 Finger,44,0.68,Snacks
+2024-02-12,Kitkat 4 Finger,56,0.73,Snacks
+2024-02-19,Kitkat 4 Finger,81,0.7,Snacks
+2024-02-26,Kitkat 4 Finger,117,0.72,Snacks
+2024-03-04,Kitkat 4 Finger,168,0.69,Snacks
+2024-03-11,Kitkat 4 Finger,162,0.71,Snacks
+2024-03-18,Kitkat 4 Finger,156,0.69,Snacks
+2024-03-25,Kitkat 4 Finger,125,0.71,Snacks
+2024-04-01,Kitkat 4 Finger,115,0.69,Snacks
+2024-04-08,Kitkat 4 Finger,89,0.73,Snacks
+2024-04-15,Kitkat 4 Finger,89,0.73,Snacks
+2024-04-22,Kitkat 4 Finger,59,0.69,Snacks
+2024-04-29,Kitkat 4 Finger,45,0.73,Snacks
+2024-05-06,Kitkat 4 Finger,51,0.71,Snacks
+2024-05-13,Kitkat 4 Finger,49,0.69,Snacks
+2024-05-20,Kitkat 4 Finger,50,0.68,Snacks
+2024-05-27,Kitkat 4 Finger,62,0.72,Snacks
+2024-06-03,Kitkat 4 Finger,77,0.72,Snacks
+2024-06-10,Kitkat 4 Finger,85,0.71,Snacks
+2024-06-17,Kitkat 4 Finger,84,0.73,Snacks
+2024-06-24,Kitkat 4 Finger,65,0.73,Snacks
+2024-07-01,Kitkat 4 Finger,50,0.67,Snacks
+2024-07-08,Kitkat 4 Finger,35,0.68,Snacks
+2024-07-15,Kitkat 4 Finger,35,0.73,Snacks
+2024-07-22,Kitkat 4 Finger,32,0.67,Snacks
+2024-07-29,Kitkat 4 Finger,36,0.68,Snacks
+2024-08-05,Kitkat 4 Finger,36,0.71,Snacks
+2024-08-12,Kitkat 4 Finger,44,0.73,Snacks
+2024-08-19,Kitkat 4 Finger,41,0.72,Snacks
+2024-08-26,Kitkat 4 Finger,48,0.7,Snacks
+2024-09-02,Kitkat 4 Finger,45,0.73,Snacks
+2024-09-09,Kitkat 4 Finger,43,0.73,Snacks
+2024-09-16,Kitkat 4 Finger,38,0.73,Snacks
+2024-09-23,Kitkat 4 Finger,51,0.67,Snacks
+2024-09-30,Kitkat 4 Finger,52,0.7,Snacks
+2024-10-07,Kitkat 4 Finger,42,0.71,Snacks
+2024-10-14,Kitkat 4 Finger,41,0.73,Snacks
+2024-10-21,Kitkat 4 Finger,46,0.72,Snacks
+2024-10-28,Kitkat 4 Finger,43,0.7,Snacks
+2024-11-04,Kitkat 4 Finger,47,0.68,Snacks
+2024-11-11,Kitkat 4 Finger,57,0.7,Snacks
+2024-11-18,Kitkat 4 Finger,57,0.73,Snacks
+2024-11-25,Kitkat 4 Finger,71,0.72,Snacks
+2024-12-02,Kitkat 4 Finger,76,0.69,Snacks
+2024-12-09,Kitkat 4 Finger,65,0.7,Snacks
+2024-12-16,Kitkat 4 Finger,58,0.68,Snacks
+2024-12-23,Kitkat 4 Finger,58,0.73,Snacks
+2024-01-01,Clorox Wipes 35ct,31,1.79,Cleaning
+2024-01-08,Clorox Wipes 35ct,27,1.77,Cleaning
+2024-01-15,Clorox Wipes 35ct,28,1.86,Cleaning
+2024-01-22,Clorox Wipes 35ct,29,1.83,Cleaning
+2024-01-29,Clorox Wipes 35ct,30,1.76,Cleaning
+2024-02-05,Clorox Wipes 35ct,31,1.88,Cleaning
+2024-02-12,Clorox Wipes 35ct,29,1.8,Cleaning
+2024-02-19,Clorox Wipes 35ct,25,1.85,Cleaning
+2024-02-26,Clorox Wipes 35ct,25,1.84,Cleaning
+2024-03-04,Clorox Wipes 35ct,27,1.88,Cleaning
+2024-03-11,Clorox Wipes 35ct,27,1.83,Cleaning
+2024-03-18,Clorox Wipes 35ct,23,1.72,Cleaning
+2024-03-25,Clorox Wipes 35ct,29,1.88,Cleaning
+2024-04-01,Clorox Wipes 35ct,27,1.85,Cleaning
+2024-04-08,Clorox Wipes 35ct,25,1.86,Cleaning
+2024-04-15,Clorox Wipes 35ct,23,1.84,Cleaning
+2024-04-22,Clorox Wipes 35ct,21,1.8,Cleaning
+2024-04-29,Clorox Wipes 35ct,24,1.82,Cleaning
+2024-05-06,Clorox Wipes 35ct,26,1.82,Cleaning
+2024-05-13,Clorox Wipes 35ct,24,1.8,Cleaning
+2024-05-20,Clorox Wipes 35ct,23,1.81,Cleaning
+2024-05-27,Clorox Wipes 35ct,28,1.81,Cleaning
+2024-06-03,Clorox Wipes 35ct,37,1.89,Cleaning
+2024-06-10,Clorox Wipes 35ct,39,1.86,Cleaning
+2024-06-17,Clorox Wipes 35ct,40,1.86,Cleaning
+2024-06-24,Clorox Wipes 35ct,35,1.73,Cleaning
+2024-07-01,Clorox Wipes 35ct,22,1.74,Cleaning
+2024-07-08,Clorox Wipes 35ct,19,1.8,Cleaning
+2024-07-15,Clorox Wipes 35ct,23,1.76,Cleaning
+2024-07-22,Clorox Wipes 35ct,20,1.78,Cleaning
+2024-07-29,Clorox Wipes 35ct,20,1.81,Cleaning
+2024-08-05,Clorox Wipes 35ct,23,1.75,Cleaning
+2024-08-12,Clorox Wipes 35ct,21,1.86,Cleaning
+2024-08-19,Clorox Wipes 35ct,20,1.86,Cleaning
+2024-08-26,Clorox Wipes 35ct,21,1.73,Cleaning
+2024-09-02,Clorox Wipes 35ct,18,1.81,Cleaning
+2024-09-09,Clorox Wipes 35ct,16,1.71,Cleaning
+2024-09-16,Clorox Wipes 35ct,16,1.8,Cleaning
+2024-09-23,Clorox Wipes 35ct,18,1.85,Cleaning
+2024-09-30,Clorox Wipes 35ct,18,1.86,Cleaning
+2024-10-07,Clorox Wipes 35ct,15,1.81,Cleaning
+2024-10-14,Clorox Wipes 35ct,15,1.75,Cleaning
+2024-10-21,Clorox Wipes 35ct,19,1.87,Cleaning
+2024-10-28,Clorox Wipes 35ct,16,1.72,Cleaning
+2024-11-04,Clorox Wipes 35ct,14,1.88,Cleaning
+2024-11-11,Clorox Wipes 35ct,18,1.81,Cleaning
+2024-11-18,Clorox Wipes 35ct,13,1.88,Cleaning
+2024-11-25,Clorox Wipes 35ct,14,1.88,Cleaning
+2024-12-02,Clorox Wipes 35ct,15,1.85,Cleaning
+2024-12-09,Clorox Wipes 35ct,15,1.78,Cleaning
+2024-12-16,Clorox Wipes 35ct,12,1.74,Cleaning
+2024-12-23,Clorox Wipes 35ct,13,1.86,Cleaning
+2024-01-01,Indomie Single Pack,53,0.36,Dry Goods
+2024-01-08,Indomie Single Pack,52,0.36,Dry Goods
+2024-01-15,Indomie Single Pack,48,0.37,Dry Goods
+2024-01-22,Indomie Single Pack,57,0.35,Dry Goods
+2024-01-29,Indomie Single Pack,60,0.33,Dry Goods
+2024-02-05,Indomie Single Pack,51,0.36,Dry Goods
+2024-02-12,Indomie Single Pack,67,0.36,Dry Goods
+2024-02-19,Indomie Single Pack,120,0.35,Dry Goods
+2024-02-26,Indomie Single Pack,217,0.33,Dry Goods
+2024-03-04,Indomie Single Pack,371,0.37,Dry Goods
+2024-03-11,Indomie Single Pack,429,0.34,Dry Goods
+2024-03-18,Indomie Single Pack,456,0.35,Dry Goods
+2024-03-25,Indomie Single Pack,216,0.36,Dry Goods
+2024-04-01,Indomie Single Pack,95,0.35,Dry Goods
+2024-04-08,Indomie Single Pack,73,0.36,Dry Goods
+2024-04-15,Indomie Single Pack,40,0.34,Dry Goods
+2024-04-22,Indomie Single Pack,49,0.35,Dry Goods
+2024-04-29,Indomie Single Pack,48,0.34,Dry Goods
+2024-05-06,Indomie Single Pack,39,0.33,Dry Goods
+2024-05-13,Indomie Single Pack,41,0.35,Dry Goods
+2024-05-20,Indomie Single Pack,46,0.34,Dry Goods
+2024-05-27,Indomie Single Pack,55,0.35,Dry Goods
+2024-06-03,Indomie Single Pack,74,0.35,Dry Goods
+2024-06-10,Indomie Single Pack,71,0.34,Dry Goods
+2024-06-17,Indomie Single Pack,62,0.35,Dry Goods
+2024-06-24,Indomie Single Pack,55,0.35,Dry Goods
+2024-07-01,Indomie Single Pack,43,0.35,Dry Goods
+2024-07-08,Indomie Single Pack,34,0.36,Dry Goods
+2024-07-15,Indomie Single Pack,43,0.37,Dry Goods
+2024-07-22,Indomie Single Pack,39,0.34,Dry Goods
+2024-07-29,Indomie Single Pack,36,0.34,Dry Goods
+2024-08-05,Indomie Single Pack,35,0.35,Dry Goods
+2024-08-12,Indomie Single Pack,32,0.35,Dry Goods
+2024-08-19,Indomie Single Pack,35,0.35,Dry Goods
+2024-08-26,Indomie Single Pack,31,0.34,Dry Goods
+2024-09-02,Indomie Single Pack,32,0.35,Dry Goods
+2024-09-09,Indomie Single Pack,35,0.34,Dry Goods
+2024-09-16,Indomie Single Pack,30,0.34,Dry Goods
+2024-09-23,Indomie Single Pack,37,0.34,Dry Goods
+2024-09-30,Indomie Single Pack,33,0.36,Dry Goods
+2024-10-07,Indomie Single Pack,30,0.34,Dry Goods
+2024-10-14,Indomie Single Pack,34,0.36,Dry Goods
+2024-10-21,Indomie Single Pack,35,0.34,Dry Goods
+2024-10-28,Indomie Single Pack,28,0.37,Dry Goods
+2024-11-04,Indomie Single Pack,27,0.34,Dry Goods
+2024-11-11,Indomie Single Pack,33,0.37,Dry Goods
+2024-11-18,Indomie Single Pack,26,0.36,Dry Goods
+2024-11-25,Indomie Single Pack,28,0.35,Dry Goods
+2024-12-02,Indomie Single Pack,25,0.35,Dry Goods
+2024-12-09,Indomie Single Pack,29,0.35,Dry Goods
+2024-12-16,Indomie Single Pack,23,0.35,Dry Goods
+2024-12-23,Indomie Single Pack,26,0.35,Dry Goods
+2024-01-01,Al Alali Beans 400g,26,0.9,Canned Goods
+2024-01-08,Al Alali Beans 400g,28,0.9,Canned Goods
+2024-01-15,Al Alali Beans 400g,26,0.89,Canned Goods
+2024-01-22,Al Alali Beans 400g,23,0.92,Canned Goods
+2024-01-29,Al Alali Beans 400g,26,0.93,Canned Goods
+2024-02-05,Al Alali Beans 400g,23,0.9,Canned Goods
+2024-02-12,Al Alali Beans 400g,24,0.88,Canned Goods
+2024-02-19,Al Alali Beans 400g,24,0.92,Canned Goods
+2024-02-26,Al Alali Beans 400g,25,0.86,Canned Goods
+2024-03-04,Al Alali Beans 400g,26,0.9,Canned Goods
+2024-03-11,Al Alali Beans 400g,22,0.9,Canned Goods
+2024-03-18,Al Alali Beans 400g,25,0.92,Canned Goods
+2024-03-25,Al Alali Beans 400g,22,0.93,Canned Goods
+2024-04-01,Al Alali Beans 400g,21,0.94,Canned Goods
+2024-04-08,Al Alali Beans 400g,22,0.91,Canned Goods
+2024-04-15,Al Alali Beans 400g,18,0.92,Canned Goods
+2024-04-22,Al Alali Beans 400g,22,0.89,Canned Goods
+2024-04-29,Al Alali Beans 400g,21,0.86,Canned Goods
+2024-05-06,Al Alali Beans 400g,23,0.92,Canned Goods
+2024-05-13,Al Alali Beans 400g,19,0.92,Canned Goods
+2024-05-20,Al Alali Beans 400g,22,0.89,Canned Goods
+2024-05-27,Al Alali Beans 400g,17,0.88,Canned Goods
+2024-06-03,Al Alali Beans 400g,19,0.9,Canned Goods
+2024-06-10,Al Alali Beans 400g,19,0.91,Canned Goods
+2024-06-17,Al Alali Beans 400g,18,0.89,Canned Goods
+2024-06-24,Al Alali Beans 400g,20,0.91,Canned Goods
+2024-07-01,Al Alali Beans 400g,18,0.89,Canned Goods
+2024-07-08,Al Alali Beans 400g,15,0.86,Canned Goods
+2024-07-15,Al Alali Beans 400g,17,0.94,Canned Goods
+2024-07-22,Al Alali Beans 400g,15,0.94,Canned Goods
+2024-07-29,Al Alali Beans 400g,15,0.88,Canned Goods
+2024-08-05,Al Alali Beans 400g,17,0.87,Canned Goods
+2024-08-12,Al Alali Beans 400g,16,0.9,Canned Goods
+2024-08-19,Al Alali Beans 400g,16,0.92,Canned Goods
+2024-08-26,Al Alali Beans 400g,15,0.88,Canned Goods
+2024-09-02,Al Alali Beans 400g,17,0.87,Canned Goods
+2024-09-09,Al Alali Beans 400g,17,0.91,Canned Goods
+2024-09-16,Al Alali Beans 400g,16,0.87,Canned Goods
+2024-09-23,Al Alali Beans 400g,17,0.88,Canned Goods
+2024-09-30,Al Alali Beans 400g,13,0.87,Canned Goods
+2024-10-07,Al Alali Beans 400g,15,0.94,Canned Goods
+2024-10-14,Al Alali Beans 400g,13,0.89,Canned Goods
+2024-10-21,Al Alali Beans 400g,13,0.91,Canned Goods
+2024-10-28,Al Alali Beans 400g,13,0.86,Canned Goods
+2024-11-04,Al Alali Beans 400g,14,0.87,Canned Goods
+2024-11-11,Al Alali Beans 400g,13,0.89,Canned Goods
+2024-11-18,Al Alali Beans 400g,14,0.87,Canned Goods
+2024-11-25,Al Alali Beans 400g,14,0.93,Canned Goods
+2024-12-02,Al Alali Beans 400g,11,0.86,Canned Goods
+2024-12-09,Al Alali Beans 400g,13,0.87,Canned Goods
+2024-12-16,Al Alali Beans 400g,11,0.9,Canned Goods
+2024-12-23,Al Alali Beans 400g,11,0.93,Canned Goods
+2024-01-01,McCain Nuggets 250g,20,1.42,Frozen
+2024-01-08,McCain Nuggets 250g,20,1.42,Frozen
+2024-01-15,McCain Nuggets 250g,20,1.38,Frozen
+2024-01-22,McCain Nuggets 250g,21,1.42,Frozen
+2024-01-29,McCain Nuggets 250g,21,1.43,Frozen
+2024-02-05,McCain Nuggets 250g,18,1.42,Frozen
+2024-02-12,McCain Nuggets 250g,16,1.35,Frozen
+2024-02-19,McCain Nuggets 250g,16,1.37,Frozen
+2024-02-26,McCain Nuggets 250g,17,1.43,Frozen
+2024-03-04,McCain Nuggets 250g,18,1.39,Frozen
+2024-03-11,McCain Nuggets 250g,16,1.38,Frozen
+2024-03-18,McCain Nuggets 250g,16,1.42,Frozen
+2024-03-25,McCain Nuggets 250g,18,1.42,Frozen
+2024-04-01,McCain Nuggets 250g,20,1.41,Frozen
+2024-04-08,McCain Nuggets 250g,17,1.35,Frozen
+2024-04-15,McCain Nuggets 250g,16,1.39,Frozen
+2024-04-22,McCain Nuggets 250g,14,1.38,Frozen
+2024-04-29,McCain Nuggets 250g,14,1.35,Frozen
+2024-05-06,McCain Nuggets 250g,18,1.46,Frozen
+2024-05-13,McCain Nuggets 250g,16,1.4,Frozen
+2024-05-20,McCain Nuggets 250g,17,1.39,Frozen
+2024-05-27,McCain Nuggets 250g,17,1.4,Frozen
+2024-06-03,McCain Nuggets 250g,13,1.33,Frozen
+2024-06-10,McCain Nuggets 250g,16,1.37,Frozen
+2024-06-17,McCain Nuggets 250g,16,1.41,Frozen
+2024-06-24,McCain Nuggets 250g,20,1.39,Frozen
+2024-07-01,McCain Nuggets 250g,29,1.44,Frozen
+2024-07-08,McCain Nuggets 250g,32,1.35,Frozen
+2024-07-15,McCain Nuggets 250g,23,1.44,Frozen
+2024-07-22,McCain Nuggets 250g,23,1.38,Frozen
+2024-07-29,McCain Nuggets 250g,18,1.34,Frozen
+2024-08-05,McCain Nuggets 250g,14,1.41,Frozen
+2024-08-12,McCain Nuggets 250g,15,1.34,Frozen
+2024-08-19,McCain Nuggets 250g,14,1.44,Frozen
+2024-08-26,McCain Nuggets 250g,12,1.47,Frozen
+2024-09-02,McCain Nuggets 250g,12,1.38,Frozen
+2024-09-09,McCain Nuggets 250g,14,1.39,Frozen
+2024-09-16,McCain Nuggets 250g,14,1.44,Frozen
+2024-09-23,McCain Nuggets 250g,11,1.44,Frozen
+2024-09-30,McCain Nuggets 250g,12,1.38,Frozen
+2024-10-07,McCain Nuggets 250g,12,1.42,Frozen
+2024-10-14,McCain Nuggets 250g,10,1.35,Frozen
+2024-10-21,McCain Nuggets 250g,10,1.36,Frozen
+2024-10-28,McCain Nuggets 250g,9,1.38,Frozen
+2024-11-04,McCain Nuggets 250g,10,1.41,Frozen
+2024-11-11,McCain Nuggets 250g,10,1.43,Frozen
+2024-11-18,McCain Nuggets 250g,10,1.37,Frozen
+2024-11-25,McCain Nuggets 250g,11,1.47,Frozen
+2024-12-02,McCain Nuggets 250g,10,1.34,Frozen
+2024-12-09,McCain Nuggets 250g,11,1.44,Frozen
+2024-12-16,McCain Nuggets 250g,11,1.47,Frozen
+2024-12-23,McCain Nuggets 250g,10,1.35,Frozen
+2024-01-01,Colgate Mouthwash,20,2.05,Personal Care
+2024-01-08,Colgate Mouthwash,19,2.17,Personal Care
+2024-01-15,Colgate Mouthwash,19,2.14,Personal Care
+2024-01-22,Colgate Mouthwash,17,2.12,Personal Care
+2024-01-29,Colgate Mouthwash,16,2.08,Personal Care
+2024-02-05,Colgate Mouthwash,17,2.13,Personal Care
+2024-02-12,Colgate Mouthwash,19,2.01,Personal Care
+2024-02-19,Colgate Mouthwash,17,2.05,Personal Care
+2024-02-26,Colgate Mouthwash,19,2.07,Personal Care
+2024-03-04,Colgate Mouthwash,18,2.06,Personal Care
+2024-03-11,Colgate Mouthwash,17,2.16,Personal Care
+2024-03-18,Colgate Mouthwash,30,2.15,Personal Care
+2024-03-25,Colgate Mouthwash,35,2.13,Personal Care
+2024-04-01,Colgate Mouthwash,42,2.01,Personal Care
+2024-04-08,Colgate Mouthwash,35,2.04,Personal Care
+2024-04-15,Colgate Mouthwash,26,2.04,Personal Care
+2024-04-22,Colgate Mouthwash,17,2.17,Personal Care
+2024-04-29,Colgate Mouthwash,14,2.12,Personal Care
+2024-05-06,Colgate Mouthwash,15,2.1,Personal Care
+2024-05-13,Colgate Mouthwash,14,2.14,Personal Care
+2024-05-20,Colgate Mouthwash,12,2.02,Personal Care
+2024-05-27,Colgate Mouthwash,15,2.09,Personal Care
+2024-06-03,Colgate Mouthwash,12,2.18,Personal Care
+2024-06-10,Colgate Mouthwash,13,2.0,Personal Care
+2024-06-17,Colgate Mouthwash,15,2.04,Personal Care
+2024-06-24,Colgate Mouthwash,14,2.02,Personal Care
+2024-07-01,Colgate Mouthwash,14,2.03,Personal Care
+2024-07-08,Colgate Mouthwash,15,2.05,Personal Care
+2024-07-15,Colgate Mouthwash,13,2.05,Personal Care
+2024-07-22,Colgate Mouthwash,12,2.18,Personal Care
+2024-07-29,Colgate Mouthwash,11,2.08,Personal Care
+2024-08-05,Colgate Mouthwash,11,2.14,Personal Care
+2024-08-12,Colgate Mouthwash,11,2.13,Personal Care
+2024-08-19,Colgate Mouthwash,12,2.0,Personal Care
+2024-08-26,Colgate Mouthwash,11,2.02,Personal Care
+2024-09-02,Colgate Mouthwash,10,2.14,Personal Care
+2024-09-09,Colgate Mouthwash,10,2.14,Personal Care
+2024-09-16,Colgate Mouthwash,12,2.2,Personal Care
+2024-09-23,Colgate Mouthwash,11,2.02,Personal Care
+2024-09-30,Colgate Mouthwash,9,2.08,Personal Care
+2024-10-07,Colgate Mouthwash,11,2.02,Personal Care
+2024-10-14,Colgate Mouthwash,10,2.18,Personal Care
+2024-10-21,Colgate Mouthwash,9,2.16,Personal Care
+2024-10-28,Colgate Mouthwash,11,2.02,Personal Care
+2024-11-04,Colgate Mouthwash,11,2.02,Personal Care
+2024-11-11,Colgate Mouthwash,10,2.0,Personal Care
+2024-11-18,Colgate Mouthwash,10,2.09,Personal Care
+2024-11-25,Colgate Mouthwash,10,2.13,Personal Care
+2024-12-02,Colgate Mouthwash,8,2.08,Personal Care
+2024-12-09,Colgate Mouthwash,9,2.18,Personal Care
+2024-12-16,Colgate Mouthwash,7,2.02,Personal Care
+2024-12-23,Colgate Mouthwash,9,2.12,Personal Care

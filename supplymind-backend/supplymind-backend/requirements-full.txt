@@ -1,0 +1,15 @@
+# Core requirements (always needed)
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+pandas==2.2.0
+numpy==1.26.3
+scikit-learn==1.4.0
+statsmodels==0.14.1
+pmdarima==2.0.4
+lightgbm==4.3.0
+openpyxl==3.1.2
+
+# Optional: Prophet (heavy dependency, may cause memory issues on free tier)
+# Uncomment the line below to enable Prophet forecasting
+# prophet==1.1.5
